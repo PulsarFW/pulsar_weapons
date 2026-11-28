@@ -15,10 +15,6 @@ CreateThread(function()
 		[`WEAPON_NIGHTSTICK`] = 0.5,
 		[`WEAPON_BALL`] = 0.1,
 		-- custom melee weapon pack
-		[`WEAPON_KATANA`] = 0.45,
-		[`WEAPON_SHIV`] = 0.35,
-		[`WEAPON_SLEDGEHAMMER`] = 0.4,
-		[`WEAPON_KARAMBIT`] = 0.4,
 		[`WEAPON_KEYBOARD`] = 0.3,
 	}
 end)

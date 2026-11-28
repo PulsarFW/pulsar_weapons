@@ -1,8 +1,4 @@
 -- Melees
-AddTextEntry("WEAPON_KATANA", "Katana")
-AddTextEntry("WEAPON_SHIV", "Shiv")
-AddTextEntry("WEAPON_SLEDGEHAMMER", "Sledge Hammer")
-AddTextEntry("WEAPON_KARAMBIT", "Karambit")
 AddTextEntry("WEAPON_KEYBOARD", "Keyboard")
 
 -- Less Lethal
@@ -20,13 +16,10 @@ AddTextEntry("WEAPON_GLOCK19GEN4", "Glock-19 Gen 4")
 AddTextEntry("WEAPON_BROWNING", "Browning Hi-Power")
 
 -- SMGs
-AddTextEntry("WEAPON_PMXFM", "Beretta PMX")
 AddTextEntry("WEAPON_MAC10", "MAC-10")
 
 -- Rifles
-AddTextEntry("WEAPON_MK47FM", "Mk47 Mutant")
 AddTextEntry("WEAPON_M6IC", "LWRC M6IC")
-AddTextEntry("WEAPON_SCARSC", "Scar SC")
 AddTextEntry("WEAPON_M4", "M4A1 Carbine")
 AddTextEntry("WEAPON_AK47", "AK-47")
 AddTextEntry("WEAPON_AK74", "AK-74")
